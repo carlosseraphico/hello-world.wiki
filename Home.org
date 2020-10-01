@@ -1,0 +1,3 @@
+Welcome to the hello-world wiki!*** 
+here you'll find usefull information regarding this code.** 
+Comment if you have any changes in mind
